@@ -1,0 +1,4 @@
+Blind Drive | Hard Mode
+Extract all files together. Open index.html for solo play. Graphics, CSS, controls and generated audio are embedded. Speech uses your browser's available voices.
+For multiplayer use Node.js 22.13+ (24 recommended) and run npm start. Open http://localhost:3000 locally. For friends use a single HTTPS Node web service, start command npm start. No npm dependencies. GitHub Pages alone supports solo only. Microphone permission and WebRTC connectivity are required. Rooms reset when the server restarts.
+This portable edition saves progress in the browser. The original hosted worker.js includes account sync for the original trusted hosting environment only. The standalone server disables account sync. Edit index.html for portable gameplay. schema.sql initializes the room database.
